@@ -1,0 +1,45 @@
+# IDE и редакторы
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+
+# Логи
+*.log
+logs/
+
+# Временные файлы
+*.tmp
+*.temp
+.cache/
+
+# Операционные системы
+.DS_Store
+.windows/
+Thumbs.db
+
+# Локальные настройки
+.env
+.env.local
+.env.*.local
+
+# Кэш браузера и временные данные
+dist/
+build/
+.next/
+out/
+
+# Медиафайлы (опционально, если не нужны в репозитории)
+# *.jpg
+# *.jpeg
+# *.png
+# *.gif
